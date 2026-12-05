@@ -1,11 +1,4 @@
 {
-  "2026-11-03": {
-    "Wauwatosa": 563.4,
-    "Milwaukee Downtown": 151.07,
-    "Grayslake": 0.0,
-    "Milwaukee Eastside": 296.73,
-    "Mequon": 45.37
-  },
   "2026-11-04": {
     "Wauwatosa": 719.08,
     "Milwaukee Downtown": 151.07,
@@ -215,5 +208,12 @@
     "Grayslake": 0.0,
     "Milwaukee Eastside": 64.74,
     "Mequon": 264.55
+  },
+  "2026-12-04": {
+    "Wauwatosa": 531.64,
+    "Milwaukee Downtown": 116.53,
+    "Grayslake": 0.0,
+    "Milwaukee Eastside": 64.74,
+    "Mequon": 179.81
   }
 }
