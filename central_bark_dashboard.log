@@ -103737,3 +103737,122 @@
 [2026-12-23 08:32:27] Dashboard saved to /home/runner/work/centralbark/centralbark/central_bark_dashboard.html
 [2026-12-23 08:32:27] GitHub push failed: Command '['git', '-C', '/home/runner/work/centralbark/centralbark', 'commit', '-m', 'dashboard update Dec 23, 2026 at 02:26 AM']' returned non-zero exit status 128.
 [2026-12-23 08:32:27] Done.
+[2026-12-24 01:30:18] Starting update - week Dec 20–Dec 26, 2026
+[2026-12-24 01:30:18] Pulling Wauwatosa...
+[2026-12-24 01:30:23]   DAYCARE: 354
+[2026-12-24 01:30:24]   BOARDING: 56
+[2026-12-24 01:30:25]   GROOMING: 51
+[2026-12-24 01:30:26]   SNP (boarding only): 12
+[2026-12-24 01:30:26] Pulling Milwaukee Downtown...
+[2026-12-24 01:30:29]   DAYCARE: 135
+[2026-12-24 01:30:30]   BOARDING: 6
+[2026-12-24 01:30:31]   GROOMING: 18
+[2026-12-24 01:30:32]   SNP (boarding only): 2
+[2026-12-24 01:30:32] Pulling Grayslake...
+[2026-12-24 01:30:36]   DAYCARE: 240
+[2026-12-24 01:30:37]   BOARDING: 24
+[2026-12-24 01:30:38]   GROOMING: 46
+[2026-12-24 01:30:39]   SNP (boarding only): 9
+[2026-12-24 01:30:39] Pulling Milwaukee Eastside...
+[2026-12-24 01:30:42]   DAYCARE: 195
+[2026-12-24 01:30:43]   BOARDING: 27
+[2026-12-24 01:30:44]   GROOMING: 35
+[2026-12-24 01:30:45]   SNP (boarding only): 6
+[2026-12-24 01:30:45] Pulling Mequon...
+[2026-12-24 01:30:51]   DAYCARE: 281
+[2026-12-24 01:30:51]   BOARDING: 27
+[2026-12-24 01:30:53]   GROOMING: 34
+[2026-12-24 01:30:54]   SNP (boarding only): 4
+[2026-12-24 01:30:54] Pulling last week + clients + boarding nights...
+[2026-12-24 01:30:55]   Last week Wauwatosa: $27,904.40
+[2026-12-24 01:30:56]   Last week Milwaukee Downtown: $12,631.30
+[2026-12-24 01:30:57]   Last week Grayslake: $19,522.79
+[2026-12-24 01:30:59]   Last week Milwaukee Eastside: $17,988.88
+[2026-12-24 01:31:00]   Last week Mequon: $22,850.04
+[2026-12-24 01:31:01]   Clients Wauwatosa: new=2 total=262
+[2026-12-24 01:31:03]   Clients Milwaukee Downtown: new=0 total=107
+[2026-12-24 01:31:04]   Clients Grayslake: new=4 total=189
+[2026-12-24 01:31:06]   Clients Milwaukee Eastside: new=1 total=146
+[2026-12-24 01:31:09]   Clients Mequon: new=0 total=202
+[2026-12-24 01:31:10]   Boarding Wauwatosa: 65 dogs, 231 nights
+[2026-12-24 01:31:10]   Boarding Milwaukee Downtown: 7 dogs, 35 nights
+[2026-12-24 01:31:11]   Boarding Grayslake: 26 dogs, 102 nights
+[2026-12-24 01:31:12]   Boarding Milwaukee Eastside: 28 dogs, 152 nights
+[2026-12-24 01:31:13]   Boarding Mequon: 34 dogs, 153 nights
+[2026-12-24 01:31:13] Pulling staff performance...
+[2026-12-24 01:31:15]   Staff Wauwatosa: 6 groomers
+[2026-12-24 01:31:16]   Staff Milwaukee Downtown: 3 groomers
+[2026-12-24 01:31:17]   Staff Grayslake: 11 groomers
+[2026-12-24 01:31:18]   Staff Milwaukee Eastside: 7 groomers
+[2026-12-24 01:31:19]   Staff Mequon: 10 groomers
+[2026-12-24 01:31:19] Staff data complete.
+[2026-12-24 01:31:19] Pulling review scores...
+[2026-12-24 01:31:20]   Reviews Wauwatosa: avg=0 n=0
+[2026-12-24 01:31:21]   Reviews Milwaukee Downtown: avg=0 n=0
+[2026-12-24 01:31:22]   Reviews Grayslake: avg=0 n=0
+[2026-12-24 01:31:23]   Reviews Milwaukee Eastside: avg=0 n=0
+[2026-12-24 01:31:24]   Reviews Mequon: avg=0 n=0
+[2026-12-24 01:31:24] Review data complete.
+[2026-12-24 01:31:24] Pulling service mix...
+[2026-12-24 01:31:26]   Service mix Wauwatosa: 8 categories, total=$29,992.05
+[2026-12-24 01:31:27]   Service mix Milwaukee Downtown: 7 categories, total=$13,879.85
+[2026-12-24 01:31:29]   Service mix Grayslake: 7 categories, total=$22,599.90
+[2026-12-24 01:31:30]   Service mix Milwaukee Eastside: 7 categories, total=$17,580.17
+[2026-12-24 01:31:31]   Service mix Mequon: 7 categories, total=$24,195.73
+[2026-12-24 01:31:31] Service mix complete.
+[2026-12-24 01:31:31] Pulling client retention...
+[2026-12-24 01:31:55]   Retention Wauwatosa: {'total': 449, 'active': 411, 'lapsed_30': 23, 'lapsed_60': 15, 'lapsed_90': 0}
+[2026-12-24 01:32:09]   Retention Milwaukee Downtown: {'total': 198, 'active': 179, 'lapsed_30': 9, 'lapsed_60': 10, 'lapsed_90': 0}
+[2026-12-24 01:32:27]   Retention Grayslake: {'total': 283, 'active': 247, 'lapsed_30': 20, 'lapsed_60': 16, 'lapsed_90': 0}
+[2026-12-24 01:32:42]   Retention Milwaukee Eastside: {'total': 230, 'active': 205, 'lapsed_30': 17, 'lapsed_60': 8, 'lapsed_90': 0}
+[2026-12-24 01:33:01]   Retention Mequon: {'total': 334, 'active': 306, 'lapsed_30': 19, 'lapsed_60': 9, 'lapsed_90': 0}
+[2026-12-24 01:33:01] Retention data complete.
+[2026-12-24 01:33:01] Pulling cancellation rates...
+[2026-12-24 01:33:03]   Cancellations Wauwatosa: Grooming 6/41 (14.6%) Daycare 180/467 (38.5%) | SNP+DNP total: 14
+[2026-12-24 01:33:06]   Cancellations Milwaukee Downtown: Grooming 14/29 (48.3%) Daycare 176/296 (59.5%) | SNP+DNP total: 11
+[2026-12-24 01:33:09]   Cancellations Grayslake: Grooming 5/37 (13.5%) Daycare 157/352 (44.6%) | SNP+DNP total: 26
+[2026-12-24 01:33:11]   Cancellations Milwaukee Eastside: Grooming 18/46 (39.1%) Daycare 154/325 (47.4%) | SNP+DNP total: 18
+[2026-12-24 01:33:13]   Cancellations Mequon: Grooming 13/47 (27.7%) Daycare 197/418 (47.1%) | SNP+DNP total: 8
+[2026-12-24 01:33:13] Cancellation data complete.
+[2026-12-24 01:33:17]   Q1 Wauwatosa: $467,958.60 / $407,470.41 (100.0%)
+[2026-12-24 01:33:21]   Q1 Milwaukee Downtown: $239,105.88 / $210,682.50 (100.0%)
+[2026-12-24 01:33:25]   Q1 Grayslake: $350,778.64 / $308,919.96 (100.0%)
+[2026-12-24 01:33:29]   Q1 Milwaukee Eastside: $292,356.18 / $248,644.96 (100.0%)
+[2026-12-24 01:33:33]   Q1 Mequon: $385,077.06 / $348,461.52 (100.0%)
+[2026-12-24 01:33:33] Data complete - building HTML...
+[2026-12-24 01:33:35]   Retail Wauwatosa: $749.05 (2.5%% of revenue)
+[2026-12-24 01:33:35]   Retail Milwaukee Downtown: $106.85 (0.8%% of revenue)
+[2026-12-24 01:33:37]   Retail Grayslake: $683.65 (3.0%% of revenue)
+[2026-12-24 01:33:38]   Retail Milwaukee Eastside: $41.17 (0.2%% of revenue)
+[2026-12-24 01:33:39]   Retail Mequon: $205.73 (0.9%% of revenue)
+[2026-12-24 01:33:44]   YTD Wauwatosa: $1,784,310.18 vs LY $1,667,071.10 (+7.0%)
+[2026-12-24 01:33:48]   YTD Milwaukee Downtown: $834,973.92 vs LY $823,607.13 (+1.4%)
+[2026-12-24 01:33:53]   YTD Grayslake: $1,341,657.03 vs LY $1,189,276.76 (+12.8%)
+[2026-12-24 01:33:57]   YTD Milwaukee Eastside: $1,055,153.28 vs LY $988,427.36 (+6.8%)
+[2026-12-24 01:34:02]   YTD Mequon: $1,453,372.35 vs LY $1,283,835.26 (+13.2%)
+[2026-12-24 01:34:02] Data complete - building HTML...
+[2026-12-24 01:34:02] Pulling daily scorecard data...
+[2026-12-24 01:34:29]   Scorecard Wauwatosa: DC=99 BO=26 GR=11 Retail=$372.59
+[2026-12-24 01:34:55]   Scorecard Milwaukee Downtown: DC=37 BO=4 GR=4 Retail=$87.88
+[2026-12-24 01:35:24]   Scorecard Grayslake: DC=65 BO=17 GR=13 Retail=$493.54
+[2026-12-24 01:35:49]   Scorecard Milwaukee Eastside: DC=60 BO=13 GR=13 Retail=$8.30
+[2026-12-24 01:36:17]   Scorecard Mequon: DC=66 BO=12 GR=10 Retail=$65.85
+[2026-12-24 01:36:17] Scorecard data complete.
+[2026-12-24 01:36:17] Pulling tomorrow's bookings...
+[2026-12-24 01:36:18]   Tomorrow Wauwatosa: DC=67 BO=33
+[2026-12-24 01:36:20]   Tomorrow Milwaukee Downtown: DC=12 BO=4
+[2026-12-24 01:36:22]   Tomorrow Grayslake: DC=41 BO=21
+[2026-12-24 01:36:23]   Tomorrow Milwaukee Eastside: DC=30 BO=17
+[2026-12-24 01:36:26]   Tomorrow Mequon: DC=52 BO=19
+[2026-12-24 01:36:26] Tomorrow data complete.
+[2026-12-24 01:36:26] Generating dashboard files...
+[2026-12-24 01:36:26]   Generated index.html (owner)
+[2026-12-24 01:36:26]   Generated dm.html (district manager)
+[2026-12-24 01:36:26]   Generated gm-wauwatosa.html
+[2026-12-24 01:36:26]   Generated gm-milwaukee-downtown.html
+[2026-12-24 01:36:26]   Generated gm-grayslake.html
+[2026-12-24 01:36:26]   Generated gm-milwaukee-eastside.html
+[2026-12-24 01:36:26]   Generated gm-mequon.html
+[2026-12-24 01:36:26] Dashboard saved to /home/runner/work/centralbark/centralbark/central_bark_dashboard.html
+[2026-12-24 01:36:26] GitHub push failed: Command '['git', '-C', '/home/runner/work/centralbark/centralbark', 'commit', '-m', 'dashboard update Dec 23, 2026 at 07:30 PM']' returned non-zero exit status 128.
+[2026-12-24 01:36:26] Done.
