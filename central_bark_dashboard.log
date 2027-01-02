@@ -106950,3 +106950,122 @@
 [2027-01-01 09:26:36] Dashboard saved to /home/runner/work/centralbark/centralbark/central_bark_dashboard.html
 [2027-01-01 09:26:36] GitHub push failed: Command '['git', '-C', '/home/runner/work/centralbark/centralbark', 'commit', '-m', 'dashboard update Jan 01, 2027 at 03:25 AM']' returned non-zero exit status 128.
 [2027-01-01 09:26:36] Done.
+[2027-01-02 01:30:10] Starting update - week Dec 27–Jan 02, 2027
+[2027-01-02 01:30:10] Pulling Wauwatosa...
+[2027-01-02 01:30:11]   DAYCARE: 0
+[2027-01-02 01:30:12]   BOARDING: 0
+[2027-01-02 01:30:12]   GROOMING: 0
+[2027-01-02 01:30:12]   SNP (boarding only): 0
+[2027-01-02 01:30:12] Pulling Milwaukee Downtown...
+[2027-01-02 01:30:13]   DAYCARE: 0
+[2027-01-02 01:30:13]   BOARDING: 0
+[2027-01-02 01:30:13]   GROOMING: 0
+[2027-01-02 01:30:14]   SNP (boarding only): 0
+[2027-01-02 01:30:14] Pulling Grayslake...
+[2027-01-02 01:30:14]   DAYCARE: 0
+[2027-01-02 01:30:15]   BOARDING: 0
+[2027-01-02 01:30:15]   GROOMING: 0
+[2027-01-02 01:30:15]   SNP (boarding only): 0
+[2027-01-02 01:30:15] Pulling Milwaukee Eastside...
+[2027-01-02 01:30:16]   DAYCARE: 0
+[2027-01-02 01:30:16]   BOARDING: 0
+[2027-01-02 01:30:16]   GROOMING: 0
+[2027-01-02 01:30:17]   SNP (boarding only): 0
+[2027-01-02 01:30:17] Pulling Mequon...
+[2027-01-02 01:30:17]   DAYCARE: 0
+[2027-01-02 01:30:17]   BOARDING: 0
+[2027-01-02 01:30:18]   GROOMING: 0
+[2027-01-02 01:30:18]   SNP (boarding only): 0
+[2027-01-02 01:30:18] Pulling last week + clients + boarding nights...
+[2027-01-02 01:30:18]   Last week Wauwatosa: $0.00
+[2027-01-02 01:30:18]   Last week Milwaukee Downtown: $0.00
+[2027-01-02 01:30:19]   Last week Grayslake: $0.00
+[2027-01-02 01:30:19]   Last week Milwaukee Eastside: $0.00
+[2027-01-02 01:30:19]   Last week Mequon: $0.00
+[2027-01-02 01:30:19]   Clients Wauwatosa: new=0 total=0
+[2027-01-02 01:30:20]   Clients Milwaukee Downtown: new=0 total=0
+[2027-01-02 01:30:20]   Clients Grayslake: new=0 total=0
+[2027-01-02 01:30:20]   Clients Milwaukee Eastside: new=0 total=0
+[2027-01-02 01:30:20]   Clients Mequon: new=0 total=0
+[2027-01-02 01:30:21]   Boarding Wauwatosa: 0 dogs, 0 nights
+[2027-01-02 01:30:21]   Boarding Milwaukee Downtown: 0 dogs, 0 nights
+[2027-01-02 01:30:21]   Boarding Grayslake: 0 dogs, 0 nights
+[2027-01-02 01:30:21]   Boarding Milwaukee Eastside: 0 dogs, 0 nights
+[2027-01-02 01:30:21]   Boarding Mequon: 0 dogs, 0 nights
+[2027-01-02 01:30:21] Pulling staff performance...
+[2027-01-02 01:30:22]   Staff Wauwatosa: 0 groomers
+[2027-01-02 01:30:22]   Staff Milwaukee Downtown: 0 groomers
+[2027-01-02 01:30:22]   Staff Grayslake: 0 groomers
+[2027-01-02 01:30:22]   Staff Milwaukee Eastside: 0 groomers
+[2027-01-02 01:30:23]   Staff Mequon: 0 groomers
+[2027-01-02 01:30:23] Staff data complete.
+[2027-01-02 01:30:23] Pulling review scores...
+[2027-01-02 01:30:23]   Reviews Wauwatosa: avg=0 n=0
+[2027-01-02 01:30:23]   Reviews Milwaukee Downtown: avg=0 n=0
+[2027-01-02 01:30:23]   Reviews Grayslake: avg=0 n=0
+[2027-01-02 01:30:23]   Reviews Milwaukee Eastside: avg=0 n=0
+[2027-01-02 01:30:24]   Reviews Mequon: avg=0 n=0
+[2027-01-02 01:30:24] Review data complete.
+[2027-01-02 01:30:24] Pulling service mix...
+[2027-01-02 01:30:24]   Service mix Wauwatosa: 0 categories, total=$0.00
+[2027-01-02 01:30:24]   Service mix Milwaukee Downtown: 0 categories, total=$0.00
+[2027-01-02 01:30:24]   Service mix Grayslake: 0 categories, total=$0.00
+[2027-01-02 01:30:25]   Service mix Milwaukee Eastside: 0 categories, total=$0.00
+[2027-01-02 01:30:25]   Service mix Mequon: 0 categories, total=$0.00
+[2027-01-02 01:30:25] Service mix complete.
+[2027-01-02 01:30:25] Pulling client retention...
+[2027-01-02 01:30:25]   Retention Wauwatosa: {'total': 0, 'active': 0, 'lapsed_30': 0, 'lapsed_60': 0, 'lapsed_90': 0}
+[2027-01-02 01:30:25]   Retention Milwaukee Downtown: {'total': 0, 'active': 0, 'lapsed_30': 0, 'lapsed_60': 0, 'lapsed_90': 0}
+[2027-01-02 01:30:25]   Retention Grayslake: {'total': 0, 'active': 0, 'lapsed_30': 0, 'lapsed_60': 0, 'lapsed_90': 0}
+[2027-01-02 01:30:26]   Retention Milwaukee Eastside: {'total': 0, 'active': 0, 'lapsed_30': 0, 'lapsed_60': 0, 'lapsed_90': 0}
+[2027-01-02 01:30:26]   Retention Mequon: {'total': 0, 'active': 0, 'lapsed_30': 0, 'lapsed_60': 0, 'lapsed_90': 0}
+[2027-01-02 01:30:26] Retention data complete.
+[2027-01-02 01:30:26] Pulling cancellation rates...
+[2027-01-02 01:30:27]   Cancellations Wauwatosa: Grooming 0/0 (0%) Daycare 0/0 (0%) | SNP+DNP total: 0
+[2027-01-02 01:30:27]   Cancellations Milwaukee Downtown: Grooming 0/0 (0%) Daycare 0/0 (0%) | SNP+DNP total: 0
+[2027-01-02 01:30:28]   Cancellations Grayslake: Grooming 0/0 (0%) Daycare 0/0 (0%) | SNP+DNP total: 0
+[2027-01-02 01:30:28]   Cancellations Milwaukee Eastside: Grooming 0/0 (0%) Daycare 0/0 (0%) | SNP+DNP total: 0
+[2027-01-02 01:30:28]   Cancellations Mequon: Grooming 0/0 (0%) Daycare 0/0 (0%) | SNP+DNP total: 0
+[2027-01-02 01:30:29] Cancellation data complete.
+[2027-01-02 01:30:29]   Q1 Wauwatosa: $0.00 / $0.00 (0.0%)
+[2027-01-02 01:30:30]   Q1 Milwaukee Downtown: $0.00 / $0.00 (0.0%)
+[2027-01-02 01:30:31]   Q1 Grayslake: $0.00 / $0.00 (0.0%)
+[2027-01-02 01:30:32]   Q1 Milwaukee Eastside: $0.00 / $0.00 (0.0%)
+[2027-01-02 01:30:32]   Q1 Mequon: $0.00 / $0.00 (0.0%)
+[2027-01-02 01:30:32] Data complete - building HTML...
+[2027-01-02 01:30:33]   Retail Wauwatosa: $0.00 (0.0%% of revenue)
+[2027-01-02 01:30:33]   Retail Milwaukee Downtown: $0.00 (0.0%% of revenue)
+[2027-01-02 01:30:34]   Retail Grayslake: $0.00 (0.0%% of revenue)
+[2027-01-02 01:30:34]   Retail Milwaukee Eastside: $0.00 (0.0%% of revenue)
+[2027-01-02 01:30:34]   Retail Mequon: $0.00 (0.0%% of revenue)
+[2027-01-02 01:30:35]   YTD Wauwatosa: $0.00 vs LY $0.00 (+0.0%)
+[2027-01-02 01:30:36]   YTD Milwaukee Downtown: $0.00 vs LY $0.00 (+0.0%)
+[2027-01-02 01:30:36]   YTD Grayslake: $0.00 vs LY $0.00 (+0.0%)
+[2027-01-02 01:30:37]   YTD Milwaukee Eastside: $0.00 vs LY $0.00 (+0.0%)
+[2027-01-02 01:30:38]   YTD Mequon: $0.00 vs LY $0.00 (+0.0%)
+[2027-01-02 01:30:38] Data complete - building HTML...
+[2027-01-02 01:30:38] Pulling daily scorecard data...
+[2027-01-02 01:30:46]   Scorecard Wauwatosa: DC=0 BO=0 GR=0 Retail=$0.00
+[2027-01-02 01:30:54]   Scorecard Milwaukee Downtown: DC=0 BO=0 GR=0 Retail=$0.00
+[2027-01-02 01:31:03]   Scorecard Grayslake: DC=0 BO=0 GR=0 Retail=$0.00
+[2027-01-02 01:31:10]   Scorecard Milwaukee Eastside: DC=0 BO=0 GR=0 Retail=$0.00
+[2027-01-02 01:31:18]   Scorecard Mequon: DC=0 BO=0 GR=0 Retail=$0.00
+[2027-01-02 01:31:18] Scorecard data complete.
+[2027-01-02 01:31:18] Pulling tomorrow's bookings...
+[2027-01-02 01:31:18]   Tomorrow Wauwatosa: DC=0 BO=0
+[2027-01-02 01:31:19]   Tomorrow Milwaukee Downtown: DC=0 BO=0
+[2027-01-02 01:31:19]   Tomorrow Grayslake: DC=0 BO=0
+[2027-01-02 01:31:19]   Tomorrow Milwaukee Eastside: DC=0 BO=0
+[2027-01-02 01:31:20]   Tomorrow Mequon: DC=0 BO=0
+[2027-01-02 01:31:20] Tomorrow data complete.
+[2027-01-02 01:31:20] Generating dashboard files...
+[2027-01-02 01:31:20]   Generated index.html (owner)
+[2027-01-02 01:31:20]   Generated dm.html (district manager)
+[2027-01-02 01:31:20]   Generated gm-wauwatosa.html
+[2027-01-02 01:31:20]   Generated gm-milwaukee-downtown.html
+[2027-01-02 01:31:20]   Generated gm-grayslake.html
+[2027-01-02 01:31:20]   Generated gm-milwaukee-eastside.html
+[2027-01-02 01:31:20]   Generated gm-mequon.html
+[2027-01-02 01:31:20] Dashboard saved to /home/runner/work/centralbark/centralbark/central_bark_dashboard.html
+[2027-01-02 01:31:20] GitHub push failed: Command '['git', '-C', '/home/runner/work/centralbark/centralbark', 'commit', '-m', 'dashboard update Jan 01, 2027 at 07:30 PM']' returned non-zero exit status 128.
+[2027-01-02 01:31:20] Done.
